@@ -7,8 +7,8 @@
     }
   },
   "ota": {
-    "version": "v1875fad",
-    "url": "https://github.com/bukasin1/darling-docket-releases/releases/download/ota-v1875fad/live-update-v1875fad.zip",
-    "checksum": "5fb22ef253705da0604e5c8c926106313dcdc2bbaa728531cedf4c84f5190c12"
+    "version": "v115ddfa",
+    "url": "https://github.com/bukasin1/darling-docket-releases/releases/download/ota-v115ddfa/live-update-v115ddfa.zip",
+    "checksum": "4cd00e433cd9ec649a03c1f9ad110725c61ae73bd323ee45752be2c35ebb80b5"
   }
 }
