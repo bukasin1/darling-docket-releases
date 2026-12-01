@@ -7,8 +7,8 @@
     }
   },
   "ota": {
-    "version": "va52b026",
-    "url": "https://github.com/bukasin1/darling-docket-releases/releases/download/ota-va52b026/live-update-va52b026.zip",
-    "checksum": "c28b771446e0d5723d91287b062d6c2ea0ced8ab184c75bfe8bf3255354bf47d"
+    "version": "vd924162",
+    "url": "https://github.com/bukasin1/darling-docket-releases/releases/download/ota-vd924162/live-update-vd924162.zip",
+    "checksum": "fa513b7105ceafea2133563dc29579b2c944a05550900c2e34ee3025735b1e5e"
   }
 }
