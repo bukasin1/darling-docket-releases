@@ -7,10 +7,10 @@
     }
   },
   "ota": {
-    "version": "v552ca4c",
-    "url": "https://github.com/bukasin1/darling-docket-releases/releases/download/ota-v552ca4c/live-update-v552ca4c.zip",
-    "checksum": "6f4b47862560377b6f1792730903d1d6f019013064c68e867de407801e32de31",
-    "buildTime": 1796140140,
+    "version": "v2c6e15a",
+    "url": "https://github.com/bukasin1/darling-docket-releases/releases/download/ota-v2c6e15a/live-update-v2c6e15a.zip",
+    "checksum": "822555bede71f42b741856142bff1f64e04e4f956e740f75d93364ce223bc1e9",
+    "buildTime": 1796142828,
     "minNativeVersion": "1.0.0"
   }
 }
